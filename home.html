@@ -13,8 +13,9 @@
 
     <title>Home</title>
 </head>
-<body class="bg-[#f4f5f7] h-[100vh]">
-    <nav class="flex justify-between items-center max-w-[425px] mx-auto p-3 border-b-2 border-gray-300 bg-white">
+<body class="bg-[#f4f5f7]">
+    <nav class="flex justify-between items-center max-w-[425px] mx-auto p-3 border-b-2 border-gray-300 bg-white relative mt-2">
+        <p class="absolute left-0 bottom-16 h-[40px] w-full text-[20px]" id="message"></p>
         <div class="flex justify-center items-center gap-2">
             <div class="">
                 <img src="./assets/Group.png" alt="">
@@ -39,7 +40,7 @@
             </p>
         </div>
     </section>
-    <section class="card-section mt-[24px] max-w-[425px] mx-auto bg-white">
+    <section class="card-section mt-[24px] max-w-[425px] mx-auto bg-white rounded-lg">
         <div class="grid grid-cols-3 gap-2 text-center p-2">    
             <div class="border-1 border-gray-300 p-2 rounded-xl bg-[#f4f5f7]">
                 <img src="./assets/wallet1.png" class="mx-auto" alt="">
@@ -69,15 +70,15 @@
     </section>
 
     <!-- add-money -->
-     
     <section class="add-money max-w-[425px] mx-auto mt-[30px] bg-[#f4f5f7]">
         <div class="mt-[16px] font-bold text-[18px] text-[#080808e6]">Add Money</div>
-        <form class="mt-[16px] p-5 bg-white">
+        <form class="mt-[16px] p-5 bg-white rounded-lg">
             <div>
                 <label for="Bank" class="text-[#080808b3] font-semibold">Select A Bank</label><br>
                 <select class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" name="Bank" id="bank">
                     <option value="">Select A Bank</option>
                     <option value="AB BANK">AB BANK</option>
+                    <option value="Binance">Binance</option>
                     <option value="IFCI BANK">IFCI BANK</option>
                     <option value="DBL-BANK">DBL-BANK</option>
                     <option value="BD-BANK">BD-BANK</option>
@@ -102,7 +103,7 @@
     <!-- cash-out -->
     <section class="Cash-out max-w-[425px] mx-auto mt-[30px] bg-[#f4f5f7]">
         <div class="mt-[16px] font-bold text-[18px] text-[#080808e6]">Cash Out</div>
-        <form class="mt-[16px] p-5 bg-white">
+        <form class="mt-[16px] p-5 bg-white rounded-lg">
             <div>
                 <label for="Bank" class="text-[#080808b3] font-semibold">Select A Cash Out Wallet</label><br>
                 <select class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" name="Bank" id="select-cash-out-bank">
@@ -128,6 +129,76 @@
             <button class="btn w-full rounded-3xl mt-3 bg-[#0874f2] text-white" id="cash-out-btn">Withdraw Money</button>
         </form>
     </section>
+
+    <!-- Transfer Money -->
+    <section class="transfer-money max-w-[425px] mx-auto bg-[#f4f5f7] mt-[30px]">
+        <div>
+            <h1 class="mt-[16px] font-bold text-[18px] text-[#080808e6]">Transfer Money</h1>
+        </div>
+        <form class="mt-[10px] p-5 bg-white rounded-lg">
+            <div>
+                <label for="" class="text-[#080808b3] font-semibold" >User Account Number</label><br>
+                <input type="text" name="" id="send-account" placeholder="Enter 11 Digit Number" class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1">
+            </div>
+            <div>
+                <label for="" class="text-[#080808b3] font-semibold" >Amount</label><br>
+                <input type="text" name="" id="send-money-amount" placeholder="Enter Amount" class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1">
+            </div>
+            <div>
+                <label for="" class="text-[#080808b3] font-semibold" >Pin Number</label><br>
+                <input type="text" name="" id="send-pin" placeholder="Enter 4 digit Pin" class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1">
+            </div>
+            <button class="btn w-full rounded-3xl mt-3 bg-[#0874f2] text-white" id="send-money-btn">Send Money</button>
+        </form>
+    </section>
+     
+    <!-- Bonus -->
+    <section class="get-bonus max-w-[425px] mx-auto bg-[#f4f5f7] mt-[30px]">
+        <div>
+            <h1 class="mt-[16px] font-bold text-[18px] text-[#080808e6]">Get Bonus</h1>
+            <form class="mt-[10px] p-5 bg-white rounded-lg">
+                <label for="" class="text-[#080808b3] font-semibold">Enter Bonus Coupon</label>
+                <input type="text" name="" id="" placeholder="Enter Bonus Coupon" class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1">
+                <button class="btn w-full rounded-3xl mt-3 bg-[#0874f2] text-white" id="bonus-btn">Get Bonus</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Pay Bill -->
+    <section class="pay-bill max-w-[425px] mx-auto mt-[30px] bg-[#f4f5f7]">
+        <div>
+            <h1 class="mt-[16px] font-bold text-[18px] text-[#080808e6]">Pay Bill</h1>
+        </div>
+        <form class="mt-[16px] p-5 bg-white rounded-lg">
+            <div>
+                <label for="" class="text-[#080808b3] font-semibold">Select To Pay</label><br>
+                <select class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" name="Organization" id="select-organized">
+                    <option value="">Select Organization</option>
+                    <option value="Electricity">Electricity</option>
+                    <option value="Gass">Gass</option>
+                    <option value="Internet">Internet</option>
+                    <option value="TV">TV</option>
+                    <option value="Water">Water</option>
+                    <option value="Insurance">Insurance</option>
+                    <option value="Sigaret">Sigaret</option>
+                </select>
+            </div>
+            <div class="mt-[10px]">
+                <label for="" class="text-[#080808b3] font-semibold">Biller Account Number</label><br>
+                <input class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" type="text" name="" value="" id="pay-account" placeholder="Enter account number">
+            </div>
+            <div class="mt-[10px]">
+                <label for="" class="text-[#080808b3] font-semibold">Amount to Pay</label><br>
+                <input class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" type="text" name="" id="pay-amount" placeholder="Add Amount to pay">
+            </div>
+            <div class="mt-[10px]">
+                <label for="" class="text-[#080808b3] font-semibold">Pin Number</label><br>
+                <input class="p-2 rounded-xl w-full bg-[#f4f5f7] mt-1" type="text" name="" id="pay-pin" placeholder="Enter Pin">
+            </div>
+            <button class="btn w-full rounded-3xl mt-3 bg-[#0874f2] text-white" id="bill-pay-btn">Pay Now</button>
+        </form>
+    </section>
+    
 
     <script src="./home.js"></script>
 </body>
